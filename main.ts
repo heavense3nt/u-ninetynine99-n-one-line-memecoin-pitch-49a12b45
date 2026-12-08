@@ -24,7 +24,7 @@ const WEIGHTS: [number, number, number, number, number] = [3, 3, 2, 2, 1];
 
 const CANDIDATES: Candidate[] = [
   {
-    text: "SnoozeCoin: the only asset you can buy while hitting snooze — its roadmap is just five more minutes.",
+    text: "SnoozeCoin: the only asset you can buy while hitting snooze — its roadmap is five more minutes, forever.",
     scores: [10, 9, 10, 9, 9],
   },
   {
